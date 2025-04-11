@@ -1,1 +1,0 @@
-Here, I will put devices I touch and their information. I won't put anything else except basics.
