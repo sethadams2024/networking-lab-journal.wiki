@@ -56,3 +56,7 @@ Recovery mode has strict checks for hardware ID in firmware headers
 DD-WRT is an alternative, but still subject to header checks
 
 This is a normal part of diving into networking/firmware modding 
+
+
+![{FEC964C2-7023-41BE-90C7-2B3EB029DB3C}](https://github.com/user-attachments/assets/5f2df16d-c6b4-4a27-a93a-89a504eb2df5)
+
